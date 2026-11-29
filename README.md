@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Ineffective Sorts](https://imgs.xkcd.com/comics/ineffective_sorts.png)](https://xkcd.com/1185/)
+[![Forest Walk](https://imgs.xkcd.com/comics/forest_walk.png)](https://xkcd.com/2498/)
 
-*StackSort connects to StackOverflow, searches for 'sort a list', and downloads and runs code snippets until the list is sorted.*
+*The only other person to walk by was a linguist back in the 80s, but she just spent a while dissecting the phrase 'help me down' before getting distracted by a squirrel and wandering off.*
 
 <!-- xkcd:end -->
 
