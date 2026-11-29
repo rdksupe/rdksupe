@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Forest Walk](https://imgs.xkcd.com/comics/forest_walk.png)](https://xkcd.com/2498/)
+[![Carbonated Beverage Language Map](https://imgs.xkcd.com/comics/carbonated_beverage_language_map.png)](https://xkcd.com/2108/)
 
-*The only other person to walk by was a linguist back in the 80s, but she just spent a while dissecting the phrase 'help me down' before getting distracted by a squirrel and wandering off.*
+*There's one person in Missouri who says "carbo bev" who the entire rest of the country HATES.*
 
 <!-- xkcd:end -->
 
