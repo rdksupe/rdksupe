@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Carbonated Beverage Language Map](https://imgs.xkcd.com/comics/carbonated_beverage_language_map.png)](https://xkcd.com/2108/)
+[![Want](https://imgs.xkcd.com/comics/want.jpg)](https://xkcd.com/49/)
 
-*There's one person in Missouri who says "carbo bev" who the entire rest of the country HATES.*
+*Well, she's pretty hot.*
 
 <!-- xkcd:end -->
 
