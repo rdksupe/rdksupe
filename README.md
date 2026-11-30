@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Want](https://imgs.xkcd.com/comics/want.jpg)](https://xkcd.com/49/)
+[![Journal 5](https://imgs.xkcd.com/comics/journal_5.png)](https://xkcd.com/433/)
 
-*Well, she's pretty hot.*
+*'Pick you up at eight?' 'Nine. I've got to re-mine the driveway.'*
 
 <!-- xkcd:end -->
 
