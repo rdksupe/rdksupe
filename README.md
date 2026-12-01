@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Journal 5](https://imgs.xkcd.com/comics/journal_5.png)](https://xkcd.com/433/)
+[![Orion Nebula](https://imgs.xkcd.com/comics/orion_nebula.png)](https://xkcd.com/1020/)
 
-*'Pick you up at eight?' 'Nine. I've got to re-mine the driveway.'*
+*Also on the agenda: what's with his hips?*
 
 <!-- xkcd:end -->
 
