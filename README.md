@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Good Cop, Dadaist Cop](https://imgs.xkcd.com/comics/good_cop_dadaist_cop.png)](https://xkcd.com/1018/)
+[![Fifteen Years](https://imgs.xkcd.com/comics/fifteen_years.png)](https://xkcd.com/3172/)
 
-*NOW INVENT AN IMPOSSIBLE-TO-TRANSLATE LANGUAGE AND USE IT TO TELL US WHERE THE MONEY IS.*
+*"Want to feel old?" "Yes."*
 
 <!-- xkcd:end -->
 
