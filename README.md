@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Orion Nebula](https://imgs.xkcd.com/comics/orion_nebula.png)](https://xkcd.com/1020/)
+[![Good Cop, Dadaist Cop](https://imgs.xkcd.com/comics/good_cop_dadaist_cop.png)](https://xkcd.com/1018/)
 
-*Also on the agenda: what's with his hips?*
+*NOW INVENT AN IMPOSSIBLE-TO-TRANSLATE LANGUAGE AND USE IT TO TELL US WHERE THE MONEY IS.*
 
 <!-- xkcd:end -->
 
