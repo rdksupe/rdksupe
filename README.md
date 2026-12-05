@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Sauropods](https://imgs.xkcd.com/comics/sauropods.png)](https://xkcd.com/3185/)
+[![Arrow](https://imgs.xkcd.com/comics/arrow.png)](https://xkcd.com/939/)
 
-*Vertebrae Georg*
+*'The Return of the Boomerang' would make a great movie title.*
 
 <!-- xkcd:end -->
 
