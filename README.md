@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Fifteen Years](https://imgs.xkcd.com/comics/fifteen_years.png)](https://xkcd.com/3172/)
+[![Eradication](https://imgs.xkcd.com/comics/eradication.png)](https://xkcd.com/2448/)
 
-*"Want to feel old?" "Yes."*
+*When you get to hell, tell smallpox we say hello.*
 
 <!-- xkcd:end -->
 
