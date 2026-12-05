@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Eradication](https://imgs.xkcd.com/comics/eradication.png)](https://xkcd.com/2448/)
+[![Sauropods](https://imgs.xkcd.com/comics/sauropods.png)](https://xkcd.com/3185/)
 
-*When you get to hell, tell smallpox we say hello.*
+*Vertebrae Georg*
 
 <!-- xkcd:end -->
 
