@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Dockless Roombas](https://imgs.xkcd.com/comics/dockless_roombas.png)](https://xkcd.com/2195/)
+[![Spider Paleontology](https://imgs.xkcd.com/comics/spider_paleontology.png)](https://xkcd.com/1747/)
 
-*The company started out exploiting a loophole in the law banning scooters. The city was mad at first, but then they noticed how much they were saving on street cleaning.*
+*Whenever you see a video of birds doing something weird, remember: Birds are a small subset of dinosaurs, so the weirdness of birds is a small subset of the weirdness of dinosaurs.*
 
 <!-- xkcd:end -->
 
