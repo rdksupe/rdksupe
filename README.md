@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Spider Paleontology](https://imgs.xkcd.com/comics/spider_paleontology.png)](https://xkcd.com/1747/)
+[![Low-Background Metal](https://imgs.xkcd.com/comics/low_background_metal.png)](https://xkcd.com/2321/)
 
-*Whenever you see a video of birds doing something weird, remember: Birds are a small subset of dinosaurs, so the weirdness of birds is a small subset of the weirdness of dinosaurs.*
+*The only effect on the history books were a few confusing accounts of something called 'Greek fire.'*
 
 <!-- xkcd:end -->
 
