@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Arrow](https://imgs.xkcd.com/comics/arrow.png)](https://xkcd.com/939/)
+[![Dockless Roombas](https://imgs.xkcd.com/comics/dockless_roombas.png)](https://xkcd.com/2195/)
 
-*'The Return of the Boomerang' would make a great movie title.*
+*The company started out exploiting a loophole in the law banning scooters. The city was mad at first, but then they noticed how much they were saving on street cleaning.*
 
 <!-- xkcd:end -->
 
