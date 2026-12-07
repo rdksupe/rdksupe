@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Low-Background Metal](https://imgs.xkcd.com/comics/low_background_metal.png)](https://xkcd.com/2321/)
+[![Voting Machines](https://imgs.xkcd.com/comics/voting_machines.png)](https://xkcd.com/463/)
 
-*The only effect on the history books were a few confusing accounts of something called 'Greek fire.'*
+*And that's *another* crypto conference I've been kicked out of. C'mon, it's a great analogy!*
 
 <!-- xkcd:end -->
 
