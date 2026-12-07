@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Voting Machines](https://imgs.xkcd.com/comics/voting_machines.png)](https://xkcd.com/463/)
+[![Cold Complaints](https://imgs.xkcd.com/comics/cold_complaints.png)](https://xkcd.com/2714/)
 
-*And that's *another* crypto conference I've been kicked out of. C'mon, it's a great analogy!*
+*Our investigation into whining-based remedies became the first study to be halted by the IRB on the grounds that the treatment group was 'too annoying.'*
 
 <!-- xkcd:end -->
 
