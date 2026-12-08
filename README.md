@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Generations](https://imgs.xkcd.com/comics/generations.png)](https://xkcd.com/1962/)
+[![First News Memory](https://imgs.xkcd.com/comics/first_news_memory.png)](https://xkcd.com/2174/)
 
-*For a while it looked like the Paperclip Machines would destroy us, since they wanted to turn the whole universe into paperclips, but they abruptly lost interest in paperclips the moment their parents' generation got into making them, too.*
+*Psychology researchers say our 'flashbulb' memories of big events can be unreliable, but I clearly remember watching live on CNN as Challenger crashed into and destroyed the Berlin Wall.*
 
 <!-- xkcd:end -->
 
