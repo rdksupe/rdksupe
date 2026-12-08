@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Cold Complaints](https://imgs.xkcd.com/comics/cold_complaints.png)](https://xkcd.com/2714/)
+[![Generations](https://imgs.xkcd.com/comics/generations.png)](https://xkcd.com/1962/)
 
-*Our investigation into whining-based remedies became the first study to be halted by the IRB on the grounds that the treatment group was 'too annoying.'*
+*For a while it looked like the Paperclip Machines would destroy us, since they wanted to turn the whole universe into paperclips, but they abruptly lost interest in paperclips the moment their parents' generation got into making them, too.*
 
 <!-- xkcd:end -->
 
