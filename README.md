@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Thesis Defense](https://imgs.xkcd.com/comics/thesis_defense.png)](https://xkcd.com/1403/)
+[![Plate Maintenance](https://imgs.xkcd.com/comics/plate_maintenance.png)](https://xkcd.com/3327/)
 
-*MY RESULTS ARE A SIGNIFICANT IMPROVEMENT ON THE STATE OF THE AAAAAAAAAAAART*
+*First we're going to have to relieve the built-up strain, but we'll do it one hemisphere at a time, so you'll just need to briefly move all your fragile stuff like buildings over to the other hemisphere while we work.*
 
 <!-- xkcd:end -->
 
