@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![First News Memory](https://imgs.xkcd.com/comics/first_news_memory.png)](https://xkcd.com/2174/)
+[![Thesis Defense](https://imgs.xkcd.com/comics/thesis_defense.png)](https://xkcd.com/1403/)
 
-*Psychology researchers say our 'flashbulb' memories of big events can be unreliable, but I clearly remember watching live on CNN as Challenger crashed into and destroyed the Berlin Wall.*
+*MY RESULTS ARE A SIGNIFICANT IMPROVEMENT ON THE STATE OF THE AAAAAAAAAAAART*
 
 <!-- xkcd:end -->
 
