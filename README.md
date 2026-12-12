@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Seashell](https://imgs.xkcd.com/comics/seashell.png)](https://xkcd.com/1236/)
+[![GeoIP](https://imgs.xkcd.com/comics/geoip.png)](https://xkcd.com/713/)
 
-*This is roughly equivalent to 'number of times I've picked up a seashell at the ocean' / 'number of times I've picked up a seashell', which in my case is pretty close to 1, and gets much closer if we're considering only times I didn't put it to my ear.*
+*'Meet hot young singles in your mom's basement today'? Man, screw you, GeoIP.*
 
 <!-- xkcd:end -->
 
