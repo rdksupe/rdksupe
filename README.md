@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![GeoIP](https://imgs.xkcd.com/comics/geoip.png)](https://xkcd.com/713/)
+[![Abstract Pickup](https://imgs.xkcd.com/comics/abstract_pickup.png)](https://xkcd.com/2824/)
 
-*'Meet hot young singles in your mom's basement today'? Man, screw you, GeoIP.*
+*Escape Artist Frees Self From Conversation With Pickup Artist*
 
 <!-- xkcd:end -->
 
