@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Abstract Pickup](https://imgs.xkcd.com/comics/abstract_pickup.png)](https://xkcd.com/2824/)
+[![Satellite Imagery](https://imgs.xkcd.com/comics/satellite_imagery.png)](https://xkcd.com/3173/)
 
-*Escape Artist Frees Self From Conversation With Pickup Artist*
+*Every weekend I take an ATV out into the desert and spend a day tracing a faint "(C) GOOGLE 2009" watermark across the landscape.*
 
 <!-- xkcd:end -->
 
