@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Satellite Imagery](https://imgs.xkcd.com/comics/satellite_imagery.png)](https://xkcd.com/3173/)
+[![Trash](https://imgs.xkcd.com/comics/trash.png)](https://xkcd.com/1786/)
 
-*Every weekend I take an ATV out into the desert and spend a day tracing a faint "(C) GOOGLE 2009" watermark across the landscape.*
+*Plus, time's all weird in there, so most of it probably broke down and decomposed hundreds of years ago. Which reminds me, I've been meaning to get in touch with Yucca Mountain to see if they're interested in a partnership.*
 
 <!-- xkcd:end -->
 
