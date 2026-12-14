@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Trash](https://imgs.xkcd.com/comics/trash.png)](https://xkcd.com/1786/)
+[![Violin Plots](https://imgs.xkcd.com/comics/violin_plots.png)](https://xkcd.com/1967/)
 
-*Plus, time's all weird in there, so most of it probably broke down and decomposed hundreds of years ago. Which reminds me, I've been meaning to get in touch with Yucca Mountain to see if they're interested in a partnership.*
+*Strictly speaking, 'violin' refers to the internal structure of the data. The external portion visible in the plot is called the 'viola.'*
 
 <!-- xkcd:end -->
 
