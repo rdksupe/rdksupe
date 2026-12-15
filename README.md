@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Violin Plots](https://imgs.xkcd.com/comics/violin_plots.png)](https://xkcd.com/1967/)
+[![Bigger Problem](https://imgs.xkcd.com/comics/bigger_problem.png)](https://xkcd.com/2368/)
 
-*Strictly speaking, 'violin' refers to the internal structure of the data. The external portion visible in the plot is called the 'viola.'*
+*Your point that the world contains multiple problems is a real slam-dunk argument against fixing any of them.*
 
 <!-- xkcd:end -->
 
