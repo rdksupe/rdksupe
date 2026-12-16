@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Wikifriends](https://imgs.xkcd.com/comics/wikifriends.png)](https://xkcd.com/185/)
+[![Base Rate](https://imgs.xkcd.com/comics/base_rate.png)](https://xkcd.com/2476/)
 
-*It's crazy how much my gut opinion of a movie/song is swayed by what other people say, regardless of how I felt coming out of the theater.*
+*Sure, you can talk about per-capita adjustment, but if you want to solve the problem, it's obvious that this is the group you need to focus on.*
 
 <!-- xkcd:end -->
 
