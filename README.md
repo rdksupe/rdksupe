@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Bigger Problem](https://imgs.xkcd.com/comics/bigger_problem.png)](https://xkcd.com/2368/)
+[![Wikifriends](https://imgs.xkcd.com/comics/wikifriends.png)](https://xkcd.com/185/)
 
-*Your point that the world contains multiple problems is a real slam-dunk argument against fixing any of them.*
+*It's crazy how much my gut opinion of a movie/song is swayed by what other people say, regardless of how I felt coming out of the theater.*
 
 <!-- xkcd:end -->
 
