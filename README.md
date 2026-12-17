@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Base Rate](https://imgs.xkcd.com/comics/base_rate.png)](https://xkcd.com/2476/)
+[![Falling Asleep](https://imgs.xkcd.com/comics/falling_asleep.png)](https://xkcd.com/784/)
 
-*Sure, you can talk about per-capita adjustment, but if you want to solve the problem, it's obvious that this is the group you need to focus on.*
+*Sweet unintersecting dreams!*
 
 <!-- xkcd:end -->
 
