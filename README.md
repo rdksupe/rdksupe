@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Falling Asleep](https://imgs.xkcd.com/comics/falling_asleep.png)](https://xkcd.com/784/)
+[![Garden Path Sentence](https://imgs.xkcd.com/comics/garden_path_sentence.png)](https://xkcd.com/2793/)
 
-*Sweet unintersecting dreams!*
+*Arboretum Owner Denied Standing in Garden Path Suit on Grounds Grounds Appealing Appealing*
 
 <!-- xkcd:end -->
 
