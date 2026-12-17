@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Garden Path Sentence](https://imgs.xkcd.com/comics/garden_path_sentence.png)](https://xkcd.com/2793/)
+[![Incoming Asteroid](https://imgs.xkcd.com/comics/incoming_asteroid.png)](https://xkcd.com/3049/)
 
-*Arboretum Owner Denied Standing in Garden Path Suit on Grounds Grounds Appealing Appealing*
+*The bottom ones are also potentially bad news for any other planets in our solar system that have been counting on Earth having a stable orbit.*
 
 <!-- xkcd:end -->
 
