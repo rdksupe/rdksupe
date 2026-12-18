@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Old Accounts](https://imgs.xkcd.com/comics/old_accounts.png)](https://xkcd.com/1250/)
+[![3D](https://imgs.xkcd.com/comics/3d.png)](https://xkcd.com/848/)
 
-*If you close an account while it's still friends with people, it contributes to database linkage accumulation slowdown, which is a major looming problem for web infrastructure and definitely not a thing I just made up.*
+*The LINACs in the glasses frames can barely manage one MeV. You should've gone to the screening at CERN.*
 
 <!-- xkcd:end -->
 
