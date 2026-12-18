@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Core](https://imgs.xkcd.com/comics/core.png)](https://xkcd.com/913/)
+[![Old Accounts](https://imgs.xkcd.com/comics/old_accounts.png)](https://xkcd.com/1250/)
 
-*If you're a geologist or geophysicist and you don't introduce yourself by saying your name, then gesturing downward and saying "... and I study that", I don't know what you're doing with your life.*
+*If you close an account while it's still friends with people, it contributes to database linkage accumulation slowdown, which is a major looming problem for web infrastructure and definitely not a thing I just made up.*
 
 <!-- xkcd:end -->
 
