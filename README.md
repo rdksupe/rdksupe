@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Millennium Problems](https://imgs.xkcd.com/comics/millennium_problems.png)](https://xkcd.com/2320/)
+[![Core](https://imgs.xkcd.com/comics/core.png)](https://xkcd.com/913/)
 
-*The hard part about opening a hole in the proof of the Poincaré conjecture is that Grigori Perelman will come out of retirement to try to fix it by drawing a loop around the hole and contracting it to a point.*
+*If you're a geologist or geophysicist and you don't introduce yourself by saying your name, then gesturing downward and saying "... and I study that", I don't know what you're doing with your life.*
 
 <!-- xkcd:end -->
 
