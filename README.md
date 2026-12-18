@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Incoming Asteroid](https://imgs.xkcd.com/comics/incoming_asteroid.png)](https://xkcd.com/3049/)
+[![Millennium Problems](https://imgs.xkcd.com/comics/millennium_problems.png)](https://xkcd.com/2320/)
 
-*The bottom ones are also potentially bad news for any other planets in our solar system that have been counting on Earth having a stable orbit.*
+*The hard part about opening a hole in the proof of the Poincaré conjecture is that Grigori Perelman will come out of retirement to try to fix it by drawing a loop around the hole and contracting it to a point.*
 
 <!-- xkcd:end -->
 
