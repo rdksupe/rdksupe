@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Apple Jacks](https://imgs.xkcd.com/comics/apple_jacks.jpg)](https://xkcd.com/38/)
+[![Tech Support Cheat Sheet](https://imgs.xkcd.com/comics/tech_support_cheat_sheet.png)](https://xkcd.com/627/)
 
-*There used to be these ads, see . . .*
+*'Hey Megan, it's your father. How do I print out a flowchart?'*
 
 <!-- xkcd:end -->
 
