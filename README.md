@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Tech Support Cheat Sheet](https://imgs.xkcd.com/comics/tech_support_cheat_sheet.png)](https://xkcd.com/627/)
+[![Compact Graphs](https://imgs.xkcd.com/comics/compact_graphs.png)](https://xkcd.com/2864/)
 
-*'Hey Megan, it's your father. How do I print out a flowchart?'*
+*People may complain about readability, but even with jpeg compression, extracting the data points is usually computationally feasible if there aren't too many of them.*
 
 <!-- xkcd:end -->
 
