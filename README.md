@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Phishing License](https://imgs.xkcd.com/comics/phishing_license.png)](https://xkcd.com/1694/)
+[![Apple Jacks](https://imgs.xkcd.com/comics/apple_jacks.jpg)](https://xkcd.com/38/)
 
-*Later, walking out of jail after posting $10,000 bail: "Wait, this isn't the street the county jail is on."*
+*There used to be these ads, see . . .*
 
 <!-- xkcd:end -->
 
