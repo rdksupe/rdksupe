@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![3D](https://imgs.xkcd.com/comics/3d.png)](https://xkcd.com/848/)
+[![Phishing License](https://imgs.xkcd.com/comics/phishing_license.png)](https://xkcd.com/1694/)
 
-*The LINACs in the glasses frames can barely manage one MeV. You should've gone to the screening at CERN.*
+*Later, walking out of jail after posting $10,000 bail: "Wait, this isn't the street the county jail is on."*
 
 <!-- xkcd:end -->
 
