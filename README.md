@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Experimentation](https://imgs.xkcd.com/comics/experimentation.png)](https://xkcd.com/507/)
+[![Schwarzschild's Cat](https://imgs.xkcd.com/comics/schwarzschilds_cat.png)](https://xkcd.com/2088/)
 
-*I understand large sample sizes are key to a low standard error of the mean, but the entire sophomore class?*
+*Cats can be smaller than the critical limit, but they're unobservable. If one shrinks enough that it crosses the limit, it just appears to get cuter and cuter as it slowly fades from view.*
 
 <!-- xkcd:end -->
 
