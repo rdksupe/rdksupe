@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Schwarzschild's Cat](https://imgs.xkcd.com/comics/schwarzschilds_cat.png)](https://xkcd.com/2088/)
+[![Physics Lab Thermostat](https://imgs.xkcd.com/comics/physics_lab_thermostat.png)](https://xkcd.com/2989/)
 
-*Cats can be smaller than the critical limit, but they're unobservable. If one shrinks enough that it crosses the limit, it just appears to get cuter and cuter as it slowly fades from view.*
+*Hopefully the HVAC people set it to only affect the AIR in the room.*
 
 <!-- xkcd:end -->
 
