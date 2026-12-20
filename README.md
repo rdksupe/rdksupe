@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Compact Graphs](https://imgs.xkcd.com/comics/compact_graphs.png)](https://xkcd.com/2864/)
+[![Comic Fragment](https://imgs.xkcd.com/comics/comic_fragment.jpg)](https://xkcd.com/254/)
 
-*People may complain about readability, but even with jpeg compression, extracting the data points is usually computationally feasible if there aren't too many of them.*
+*No one wants an explanation more than us. Except Ms. Garofalo.*
 
 <!-- xkcd:end -->
 
