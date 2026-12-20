@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Comic Fragment](https://imgs.xkcd.com/comics/comic_fragment.jpg)](https://xkcd.com/254/)
+[![Experimentation](https://imgs.xkcd.com/comics/experimentation.png)](https://xkcd.com/507/)
 
-*No one wants an explanation more than us. Except Ms. Garofalo.*
+*I understand large sample sizes are key to a low standard error of the mean, but the entire sophomore class?*
 
 <!-- xkcd:end -->
 
