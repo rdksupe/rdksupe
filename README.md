@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Cosmologist on a Tire Swing](https://imgs.xkcd.com/comics/cosmologist_on_a_tire_swing.png)](https://xkcd.com/1352/)
+[![Marketing Interview](https://imgs.xkcd.com/comics/marketing_interview.png)](https://xkcd.com/125/)
 
-*No matter how fast I swing, I can never travel outside this loop! Maybe space outside it doesn't exist! But I bet it does. This tire came from somewhere.*
+*There are a lot of books on marketing out there. I wonder if you're safest just buying the most popular one.*
 
 <!-- xkcd:end -->
 
