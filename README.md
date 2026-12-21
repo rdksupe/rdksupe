@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Physics Lab Thermostat](https://imgs.xkcd.com/comics/physics_lab_thermostat.png)](https://xkcd.com/2989/)
+[![Screensaver](https://imgs.xkcd.com/comics/screensaver.png)](https://xkcd.com/1229/)
 
-*Hopefully the HVAC people set it to only affect the AIR in the room.*
+*I'm entering my 24th year of spending eight hours a day firing the Duck Hunt gun at the flying toasters. I'm sure I'll hit one soon.*
 
 <!-- xkcd:end -->
 
