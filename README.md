@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Entwives](https://imgs.xkcd.com/comics/entwives.png)](https://xkcd.com/2609/)
+[![Selection Effect](https://imgs.xkcd.com/comics/selection_effect.png)](https://xkcd.com/1999/)
 
-*No, we actually do have a woman who's basically part of our fellowship. She lives in Rivendell, you wouldn't know her.*
+*fMRI testing showed that subjects who don't agree to participate are much more likely to escape from the machine mid-scan.*
 
 <!-- xkcd:end -->
 
