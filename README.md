@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Marketing Interview](https://imgs.xkcd.com/comics/marketing_interview.png)](https://xkcd.com/125/)
+[![Orphaned Projects](https://imgs.xkcd.com/comics/orphaned_projects.png)](https://xkcd.com/306/)
 
-*There are a lot of books on marketing out there. I wonder if you're safest just buying the most popular one.*
+*His date works for Red Hat, who hired a coach for her, too. He advised her to 'rent lots of movies like Hitch. Guys love those.'*
 
 <!-- xkcd:end -->
 
