@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Orphaned Projects](https://imgs.xkcd.com/comics/orphaned_projects.png)](https://xkcd.com/306/)
+[![Entwives](https://imgs.xkcd.com/comics/entwives.png)](https://xkcd.com/2609/)
 
-*His date works for Red Hat, who hired a coach for her, too. He advised her to 'rent lots of movies like Hitch. Guys love those.'*
+*No, we actually do have a woman who's basically part of our fellowship. She lives in Rivendell, you wouldn't know her.*
 
 <!-- xkcd:end -->
 
