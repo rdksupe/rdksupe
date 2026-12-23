@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Pong](https://imgs.xkcd.com/comics/pong.png)](https://xkcd.com/117/)
+[![Hyperacute Interdynamics](https://imgs.xkcd.com/comics/hyperacute_interdynamics.png)](https://xkcd.com/3178/)
 
-*Following this, the pong paddle went on a mission to destroy Atari headquarters and, due to a mixup, found himself inside the game The Matrix Reloaded. Boy, was THAT ever hard to explain to him.*
+*Our models fall apart where the three theories overlap; we're unable to predict what happens when a nanometer-sized squirrel eats a grapefruit with the mass of the sun.*
 
 <!-- xkcd:end -->
 
