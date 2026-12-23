@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Selection Effect](https://imgs.xkcd.com/comics/selection_effect.png)](https://xkcd.com/1999/)
+[![How to Send a File](https://imgs.xkcd.com/comics/how_to_send_a_file.png)](https://xkcd.com/2194/)
 
-*fMRI testing showed that subjects who don't agree to participate are much more likely to escape from the machine mid-scan.*
+*Note: How To will teach you lots of cool stuff about technology, data storage, butterfly migration, and more. Also you will never see your files again.*
 
 <!-- xkcd:end -->
 
