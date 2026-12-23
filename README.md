@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![How to Send a File](https://imgs.xkcd.com/comics/how_to_send_a_file.png)](https://xkcd.com/2194/)
+[![Pong](https://imgs.xkcd.com/comics/pong.png)](https://xkcd.com/117/)
 
-*Note: How To will teach you lots of cool stuff about technology, data storage, butterfly migration, and more. Also you will never see your files again.*
+*Following this, the pong paddle went on a mission to destroy Atari headquarters and, due to a mixup, found himself inside the game The Matrix Reloaded. Boy, was THAT ever hard to explain to him.*
 
 <!-- xkcd:end -->
 
