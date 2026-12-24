@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Repair Video](https://imgs.xkcd.com/comics/repair_video.png)](https://xkcd.com/3163/)
+[![CIDABM](https://imgs.xkcd.com/comics/cidabm.png)](https://xkcd.com/2996/)
 
-*The statue should be in the likeness of whatever sculptor posted the sculpting tool repair video that was most helpful during the installation of the statue.*
+*There's a heated debate over whether the big island of Tierra del Fuego should qualify for membership.*
 
 <!-- xkcd:end -->
 
