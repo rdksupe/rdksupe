@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![CIDABM](https://imgs.xkcd.com/comics/cidabm.png)](https://xkcd.com/2996/)
+[![Group Chat Rules](https://imgs.xkcd.com/comics/group_chat_rules.png)](https://xkcd.com/2235/)
 
-*There's a heated debate over whether the big island of Tierra del Fuego should qualify for membership.*
+*There's no group chat member more enigmatic than the cool person who you all assume has the chat on mute, but who then instantly chimes in with no delay the moment something relevant to them is mentioned.*
 
 <!-- xkcd:end -->
 
