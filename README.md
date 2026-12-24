@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Hyperacute Interdynamics](https://imgs.xkcd.com/comics/hyperacute_interdynamics.png)](https://xkcd.com/3178/)
+[![Repair Video](https://imgs.xkcd.com/comics/repair_video.png)](https://xkcd.com/3163/)
 
-*Our models fall apart where the three theories overlap; we're unable to predict what happens when a nanometer-sized squirrel eats a grapefruit with the mass of the sun.*
+*The statue should be in the likeness of whatever sculptor posted the sculpting tool repair video that was most helpful during the installation of the statue.*
 
 <!-- xkcd:end -->
 
