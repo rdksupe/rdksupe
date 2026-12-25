@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Group Chat Rules](https://imgs.xkcd.com/comics/group_chat_rules.png)](https://xkcd.com/2235/)
+[![Effect Size](https://imgs.xkcd.com/comics/effect_size.png)](https://xkcd.com/2755/)
 
-*There's no group chat member more enigmatic than the cool person who you all assume has the chat on mute, but who then instantly chimes in with no delay the moment something relevant to them is mentioned.*
+*Subgroup analysis is ongoing.*
 
 <!-- xkcd:end -->
 
