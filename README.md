@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Water Phase Diagram](https://imgs.xkcd.com/comics/water_phase_diagram.png)](https://xkcd.com/1561/)
+[![Hats](https://imgs.xkcd.com/comics/hats.png)](https://xkcd.com/455/)
 
-*Vanilla Ice was produced in small quantities for years, but it wasn't until the 90s that experimenters collaborated to produce a sample that could survive at room temperature for several months.*
+*...*
 
 <!-- xkcd:end -->
 
