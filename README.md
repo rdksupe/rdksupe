@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Effect Size](https://imgs.xkcd.com/comics/effect_size.png)](https://xkcd.com/2755/)
+[![Water Phase Diagram](https://imgs.xkcd.com/comics/water_phase_diagram.png)](https://xkcd.com/1561/)
 
-*Subgroup analysis is ongoing.*
+*Vanilla Ice was produced in small quantities for years, but it wasn't until the 90s that experimenters collaborated to produce a sample that could survive at room temperature for several months.*
 
 <!-- xkcd:end -->
 
