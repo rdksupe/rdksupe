@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Hats](https://imgs.xkcd.com/comics/hats.png)](https://xkcd.com/455/)
+[![JPEG2000](https://imgs.xkcd.com/comics/jpeg2000.png)](https://xkcd.com/2254/)
 
-*...*
+*I was actually a little relieved when I learned that JPEG2000 was used in the DCI digital cinema standard. I was feeling so bad for it!*
 
 <!-- xkcd:end -->
 
