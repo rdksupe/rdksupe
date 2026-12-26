@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Russell's Teapot](https://imgs.xkcd.com/comics/russells_teapot.png)](https://xkcd.com/1866/)
+[![Square Packing](https://imgs.xkcd.com/comics/square_packing.png)](https://xkcd.com/2740/)
 
-*Unfortunately, NASA regulations state that Bertrand Russell-related payloads can only be launched within launch vehicles which do not launch themselves.*
+*I also managed to improve the solution for n=1 to s<0.97, and with some upgrades I think I can hit 0.96.*
 
 <!-- xkcd:end -->
 
