@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![JPEG2000](https://imgs.xkcd.com/comics/jpeg2000.png)](https://xkcd.com/2254/)
+[![Russell's Teapot](https://imgs.xkcd.com/comics/russells_teapot.png)](https://xkcd.com/1866/)
 
-*I was actually a little relieved when I learned that JPEG2000 was used in the DCI digital cinema standard. I was feeling so bad for it!*
+*Unfortunately, NASA regulations state that Bertrand Russell-related payloads can only be launched within launch vehicles which do not launch themselves.*
 
 <!-- xkcd:end -->
 
