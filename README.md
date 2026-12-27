@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Square Packing](https://imgs.xkcd.com/comics/square_packing.png)](https://xkcd.com/2740/)
+[![Globe Safety](https://imgs.xkcd.com/comics/globe_safety.png)](https://xkcd.com/3086/)
 
-*I also managed to improve the solution for n=1 to s<0.97, and with some upgrades I think I can hit 0.96.*
+*Frankly, given their extreme gravitational fields and general instability, even 12-inch globes should probably be banned.*
 
 <!-- xkcd:end -->
 
