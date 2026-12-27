@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Globe Safety](https://imgs.xkcd.com/comics/globe_safety.png)](https://xkcd.com/3086/)
+[![Network](https://imgs.xkcd.com/comics/network.png)](https://xkcd.com/350/)
 
-*Frankly, given their extreme gravitational fields and general instability, even 12-inch globes should probably be banned.*
+*Viruses so far have been really disappointing on the 'disable the internet' front, and time is running out. When Linux/Mac win in a decade or so the game will be over.*
 
 <!-- xkcd:end -->
 
