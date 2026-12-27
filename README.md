@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Network](https://imgs.xkcd.com/comics/network.png)](https://xkcd.com/350/)
+[![Trade Expert](https://imgs.xkcd.com/comics/trade_expert.png)](https://xkcd.com/727/)
 
-*Viruses so far have been really disappointing on the 'disable the internet' front, and time is running out. When Linux/Mac win in a decade or so the game will be over.*
+*I mean, it's been almost twenty years. Now, it's possible you're simply embedding Windows directory paths in your URIs, but in that case you need more than just a short lecture.*
 
 <!-- xkcd:end -->
 
