@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![My Phone is Dying](https://imgs.xkcd.com/comics/my_phone_is_dying.png)](https://xkcd.com/1422/)
+[![Space Mission Hearing](https://imgs.xkcd.com/comics/space_mission_hearing.png)](https://xkcd.com/2124/)
 
-*When it explodes, it will cast off its outer layers, leaving behind nothing but a slowly fading PalmPilot, calculator, or two-way pager.*
+*Our grant application contains one of those little greeting card speakers that plays spaceship noises when you open it.*
 
 <!-- xkcd:end -->
 
