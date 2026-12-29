@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![What If? 2 Flowchart](https://imgs.xkcd.com/comics/what_if_2_flowchart.png)](https://xkcd.com/2672/)
+[![Escalators](https://imgs.xkcd.com/comics/escalators.png)](https://xkcd.com/252/)
 
-*Don't worry, the dogs are all fine. That's actually kind of the problem.*
+*The one time I tried, I got hit by a slinky going down at double speed.*
 
 <!-- xkcd:end -->
 
