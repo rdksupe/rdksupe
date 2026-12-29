@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Escalators](https://imgs.xkcd.com/comics/escalators.png)](https://xkcd.com/252/)
+[![Late-Night PBS](https://imgs.xkcd.com/comics/late_night_pbs.png)](https://xkcd.com/1023/)
 
-*The one time I tried, I got hit by a slinky going down at double speed.*
+*Then it switched to these old black-and-white tapes of Bob Ross slumped against the wall of an empty room, painting the least happy trees you've ever seen. Either PBS needs to beef up studio security or I need to stop using Ambien to sleep.*
 
 <!-- xkcd:end -->
 
