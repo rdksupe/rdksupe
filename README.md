@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Space Mission Hearing](https://imgs.xkcd.com/comics/space_mission_hearing.png)](https://xkcd.com/2124/)
+[![What If? 2 Flowchart](https://imgs.xkcd.com/comics/what_if_2_flowchart.png)](https://xkcd.com/2672/)
 
-*Our grant application contains one of those little greeting card speakers that plays spaceship noises when you open it.*
+*Don't worry, the dogs are all fine. That's actually kind of the problem.*
 
 <!-- xkcd:end -->
 
