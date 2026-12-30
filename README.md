@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Pole Vault](https://imgs.xkcd.com/comics/pole_vault.png)](https://xkcd.com/2955/)
+[![Obsolete Technology](https://imgs.xkcd.com/comics/obsolete_technology.png)](https://xkcd.com/1891/)
 
-*Ugh, and we JUST went through this yesterday with javelin.*
+*And I can't believe some places still use fax machines. The electrical signals waste so much time going AROUND the Earth when neutrino beams can go straight through!*
 
 <!-- xkcd:end -->
 
