@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Obsolete Technology](https://imgs.xkcd.com/comics/obsolete_technology.png)](https://xkcd.com/1891/)
+[![Formal Languages](https://imgs.xkcd.com/comics/formal_languages.png)](https://xkcd.com/1090/)
 
-*And I can't believe some places still use fax machines. The electrical signals waste so much time going AROUND the Earth when neutrino beams can go straight through!*
+*[audience looks around] 'What just happened?' 'There must be some context we're missing.'*
 
 <!-- xkcd:end -->
 
