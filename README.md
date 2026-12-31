@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Formal Languages](https://imgs.xkcd.com/comics/formal_languages.png)](https://xkcd.com/1090/)
+[![Bug Thread](https://imgs.xkcd.com/comics/bug_thread.png)](https://xkcd.com/2881/)
 
-*[audience looks around] 'What just happened?' 'There must be some context we're missing.'*
+*After some account issues, we've added 6 new people from the beach house rental website support forum.*
 
 <!-- xkcd:end -->
 
