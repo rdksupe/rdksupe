@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Software Updates](https://imgs.xkcd.com/comics/software_updates.png)](https://xkcd.com/2224/)
+[![Wavefunction Collapse](https://imgs.xkcd.com/comics/wavefunction_collapse.png)](https://xkcd.com/3134/)
 
-*Everything is a cloud application; the ping times just vary a lot.*
+*Wavefunction collapse is only one interpretation. Under some interpretations, graduate students also have souls.*
 
 <!-- xkcd:end -->
 
