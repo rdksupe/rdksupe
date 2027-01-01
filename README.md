@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![My Favorite Things](https://imgs.xkcd.com/comics/my_favorite_things.png)](https://xkcd.com/2758/)
+[![Open Source](https://imgs.xkcd.com/comics/open_source.png)](https://xkcd.com/225/)
 
-*When an Ur guy / sells Nanni things / but the copper's bad, / He simply records his complaint for all time / "I got a bad deal / I'm maaaaad"*
+*Later we'll dress up like Big Oil thugs and jump Ralph Nader.*
 
 <!-- xkcd:end -->
 
