@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Wavefunction Collapse](https://imgs.xkcd.com/comics/wavefunction_collapse.png)](https://xkcd.com/3134/)
+[![My Favorite Things](https://imgs.xkcd.com/comics/my_favorite_things.png)](https://xkcd.com/2758/)
 
-*Wavefunction collapse is only one interpretation. Under some interpretations, graduate students also have souls.*
+*When an Ur guy / sells Nanni things / but the copper's bad, / He simply records his complaint for all time / "I got a bad deal / I'm maaaaad"*
 
 <!-- xkcd:end -->
 
