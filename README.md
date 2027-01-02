@@ -16,9 +16,9 @@ Since you're here anyway, might as well enjoy an xkcd, eh?
 
 <!-- xkcd:start -->
 
-[![Open Source](https://imgs.xkcd.com/comics/open_source.png)](https://xkcd.com/225/)
+[![Cosmological Nostalgia Content](https://imgs.xkcd.com/comics/cosmological_nostalgia_content.png)](https://xkcd.com/2764/)
 
-*Later we'll dress up like Big Oil thugs and jump Ralph Nader.*
+*Later renouncing clickbait, Einstein called his inclusion of cosmological content in general relativity the biggest blunder of his career.*
 
 <!-- xkcd:end -->
 
